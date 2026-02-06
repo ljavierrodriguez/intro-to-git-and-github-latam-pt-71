@@ -50,3 +50,33 @@ git pull origin branch
 ```bash
 git remote add origin url_repo
 ```
+
+- Ver el repositorio remoto
+
+```bash
+git remote -v
+```
+
+- Ver las ramas(branch) existentes
+
+```bash
+git branch
+```
+- Crear una nueva rama(branch)
+
+```bash
+git branch nueva_rama
+git checkout -b rama
+```
+
+- Cambiar de Rama (branch)
+
+```bash
+git checkout rama
+```
+
+- Fusionar una rama con la actual
+
+```bash
+git merge rama
+```
